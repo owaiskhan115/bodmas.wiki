@@ -1,6 +1,5 @@
 private static void Bodmas()
 		{
-
 			string equation = "4-2/2+5*3";
 
 			var temp = equation.Split('/', '*', '+', '-');
